@@ -166,6 +166,44 @@ button {
   align-items: center;
 }
 
+.purple {
+  color: #6415ff;
+}
+
+h1 {
+  font-size: 48px;
+  color: #1a202c;
+  line-height: 1.25;
+}
+
+.header__description--para {
+  margin: 32px 0;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.header__email--input {
+  width: 100%;
+  border-radius: 500px;
+  border: 2px solid rgb(229, 231, 235);
+  padding: 20px 192px 20px 32px;
+  color: rgb(36, 62, 99);
+  font-size: 16px;
+  font-weight: 500;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  transition: border-color 300ms;
+}
+
+.header__email--input:hover{
+  border-color: rgba: (160, 174, 192);
+}
+
 @media (max-width: 1024px) {
   .nav__links {
     display: none;
