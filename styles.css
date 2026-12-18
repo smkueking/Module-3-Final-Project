@@ -200,8 +200,8 @@ p {
   transition: border-color 300ms;
 }
 
-.header__email--input:hover{
-  border-color: rgba: (160, 174, 192);
+.header__email--input:hover {
+  border-color: rgb(160, 174, 192);
 }
 
 @media (max-width: 1024px) {
