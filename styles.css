@@ -189,9 +189,12 @@ p {
   position: relative;
   width: 100%;
   max-width: 448px;
+  display: flex;
+  align-items: center;
 }
 
 .header__email--input {
+  display: block;
   border-radius: 500px;
   border: 2px solid rgb(229, 231, 235);
   padding: 20px 192px 20px 32px;
