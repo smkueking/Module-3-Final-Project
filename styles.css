@@ -220,14 +220,33 @@ p {
   padding: 16px 32px;
   border-radius: 50px;
   font-weight: 700;
-}
-
-@media (max-width: 1024px) {
-  .nav__links {
-    display: none;
-  }
+  z-index: 2;
 }
 
 .btn__menu {
   display: block;
+}
+
+.header__customers--title {
+  margin-top: 80px;
+  color: #a0aec0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.6;
+}
+
+img {
+  width: 100%;
+}
+
+.header__customers {
+  margin-top: 16px;
+  padding-right: 128px;
+  opacity: 0.5;
+}
+
+@media (max-width: 1024px) {
+  .nav__links {
+    visibility: hidden;
+  }
 }
