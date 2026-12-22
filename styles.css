@@ -185,8 +185,13 @@ p {
   line-height: 1.5;
 }
 
-.header__email--input {
+.header__email {
+  position: relative;
   width: 100%;
+  max-width: 448px;
+}
+
+.header__email--input {
   border-radius: 500px;
   border: 2px solid rgb(229, 231, 235);
   padding: 20px 192px 20px 32px;
@@ -194,14 +199,24 @@ p {
   font-size: 16px;
   font-weight: 500;
   position: absolute;
-  top: 0;
-  bottom: 0;
   z-index: 1;
   transition: border-color 300ms;
 }
 
 .header__email--input:hover {
   border-color: rgb(160, 174, 192);
+}
+
+.header__email--btn {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #6415ff;
+  color: white;
+  padding: 16px 32px;
+  border-radius: 50px;
+  font-weight: 700;
 }
 
 @media (max-width: 1024px) {
