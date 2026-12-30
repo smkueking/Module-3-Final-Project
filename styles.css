@@ -307,6 +307,37 @@ img {
   text-align: center;
 }
 
+.quality {
+  display: flex;
+  flex-direction: row;
+}
+
+.quality__description {
+  max-width: 576px;
+  margin-right: 64px;
+}
+
+.quality__description, .quality__img--wrapper {
+  width: 50%;
+}
+
+.quality__img {
+  z-index: 1;
+}
+
+.quality__img--wrapper {
+  border-radius: 4px;
+  border: 1px solid rgb(229, 231, 235);
+  position: relative;
+  margin: 0 56px;
+  z-index: 2;
+  display: flex;
+}
+
+.row {
+  display: flex;
+}
+
 @media (max-width: 1024px) {
   .nav__links {
     visibility: hidden;
