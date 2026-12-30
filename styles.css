@@ -245,6 +245,30 @@ img {
   opacity: 0.5;
 }
 
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.feature {
+  width: calc(100%/3);
+}
+
+.feature__img--wrapper {
+  width: 24px;
+  height: 24px;
+}
+
+.feature__para {
+  margin-top: 16px;
+  font-size: 16px;
+  max-width: calc(634px/3);
+  color: rgb(124, 139, 161);
+  line-height: 2;
+  font-weight: 500;
+}
+
 @media (max-width: 1024px) {
   .nav__links {
     visibility: hidden;
