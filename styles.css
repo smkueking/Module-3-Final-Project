@@ -365,7 +365,6 @@ img {
 .steps__description, .steps__img--wrapper {
   width: 50%;
 }
-
 .steps__img {
   z-index: 2;
 }
@@ -391,6 +390,10 @@ img {
   margin-bottom: 24px;
   font-weight: 500;
   line-height: 2;
+}
+
+.step__tag, .step__h2 {
+  text-align: left;
 }
 
 @media (max-width: 1024px) {
