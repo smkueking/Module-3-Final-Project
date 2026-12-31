@@ -607,6 +607,10 @@ img {
   flex-direction: column;
 }
 
+.testimonials__img, .testimonials__description {
+  width: 50%;
+}
+
 @media (max-width: 1024px) {
   .nav__links {
     visibility: hidden;
