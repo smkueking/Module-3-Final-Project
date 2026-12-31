@@ -338,6 +338,14 @@ img {
   display: flex;
 }
 
+.quality__tag, .quality__title, .quality__para {
+  text-align: left;
+}
+
+.quality__title {
+  line-height: 1.25;
+}
+
 @media (max-width: 1024px) {
   .nav__links {
     visibility: hidden;
